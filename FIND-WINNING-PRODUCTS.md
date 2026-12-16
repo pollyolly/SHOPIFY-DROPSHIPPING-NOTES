@@ -1,5 +1,7 @@
 DROPSHIPPING FIND WINNING PRODUCTS
 
+Medium: https://medium.com/@johnmark_76235/dropshipping-find-winning-product-selling-9eef2762c371
+
 Finding Winning Products Based on
 - [ ] Trends - Early sign of uptrend of that product
 - [ ] Jackpot - You make it to be Winning Product
