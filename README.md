@@ -35,6 +35,7 @@ DROPSHIPPING IMPORTANT
     * Shipping Policy
     * Refund
     * Chargeback
+    * Fraudulent
 - [ ] Dropshipping
     * Regular DropShipping
     * Blind DropShipping
